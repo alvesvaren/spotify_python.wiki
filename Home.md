@@ -34,6 +34,7 @@ This project creates an easy-to-use interface for communicating with Spotify on 
 
 > ##### `open(uri: str):`
 > Plays the specified `uri` in spotify
+> 
 > `uri` is a spotify track id: `spotify:track:hereisthetrackid` 
 
 > ##### `metadata: dbus.Dictionary`
