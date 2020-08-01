@@ -65,6 +65,3 @@ This project creates an easy-to-use interface for communicating with Spotify on 
 
 > ##### `track_id: str`
 > Spotify track id (spotify uri)
-
-> ##### `art_url: str`
-> Spotify art url
